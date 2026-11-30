@@ -1,7 +1,7 @@
 import { normalizePropertyName, slugify } from './utils.js';
 
-export const LAST_UPDATED = "November 23, 2026";
-export const LAST_UPDATED_ISO = "2026-11-23T16:58:24.573833";
+export const LAST_UPDATED = "November 30, 2026";
+export const LAST_UPDATED_ISO = "2026-11-30T17:56:38.197770";
 
 const RAW_FLOOR_PLANS = [
   {
@@ -4800,8 +4800,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 3,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 849,
-    "maxPrice": 939,
+    "minPrice": 874,
+    "maxPrice": 964,
     "availability": "Available",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/64ffa1eb-5b4f-40cc-8d7b-dde0f406b5a6/672_Furnished-3-Bed-2-Bath-Rio-Grande-01-copy.png?width=660&height=445&ext=.png",
@@ -4822,8 +4822,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 1119,
-    "maxPrice": 1119,
+    "minPrice": 1144,
+    "maxPrice": 1144,
     "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/07d23f1b-0d4b-4442-be61-86b7d4892f0a/673_Furnished-2-Bed-2-Bath-Turin-01-copy.png?width=660&height=446&ext=.png",
@@ -4969,8 +4969,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 1109,
-    "maxPrice": 1109,
+    "minPrice": 1134,
+    "maxPrice": 1134,
     "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/d2d820c6-2789-428c-999c-23b5ce9169af/673_Furnished-2-Bed-2-Bath-Siena-01-copy.png?width=660&height=446&ext=.png",
@@ -5114,8 +5114,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 1129,
-    "maxPrice": 1129,
+    "minPrice": 1154,
+    "maxPrice": 1154,
     "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/ac6838b4-ea29-423c-82c2-0934f6d6c751/673_Furnished-2-Bed-2-Bath-Naples-01-copy.png?width=660&height=446&ext=.png",
@@ -7448,7 +7448,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 5.0,
     "sqFt": "1519",
     "minPrice": 1450,
-    "maxPrice": 1500,
+    "maxPrice": 1560,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_E2_1562.jpg",
@@ -8132,8 +8132,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 2.0,
     "sqFt": "1461",
-    "minPrice": 940,
-    "maxPrice": 940,
+    "minPrice": 990,
+    "maxPrice": 990,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd1606bfc6.07469590761.png",
@@ -8216,8 +8216,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1350",
-    "minPrice": 985,
-    "maxPrice": 1010,
+    "minPrice": 1034,
+    "maxPrice": 1059,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd578bf550.01114641257.png",
@@ -8225,7 +8225,6 @@ const RAW_FLOOR_PLANS = [
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
-      "Budget-friendly rent (under $1,000/mo)",
       "Direct lease available"
     ],
     "cons": []
@@ -8578,6 +8577,25 @@ const RAW_FLOOR_PLANS = [
   },
   {
     "property": "Yugo Austin Corner",
+    "plan": "2 Bed, 1.5 Bath Loft",
+    "roomType": "2 Bed / 5.0 Bath",
+    "beds": 2,
+    "baths": 5.0,
+    "sqFt": "",
+    "minPrice": 1319,
+    "maxPrice": null,
+    "availability": "Available",
+    "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-1-5-bath-loft-642692",
+    "imagePath": "https://yugo.com/resource/blob/642360/6d871285bc6806efc64cce28c2650582/yugo-austincorner-702-9-data.jpg",
+    "dataWarning": null,
+    "pros": [
+      "Fully furnished options available",
+      "Direct lease available"
+    ],
+    "cons": []
+  },
+  {
+    "property": "Yugo Austin Corner",
     "plan": "3 Bed, 2 Bath Deluxe",
     "roomType": "3 Bed / 2.0 Bath",
     "beds": 3,
@@ -8700,26 +8718,6 @@ const RAW_FLOOR_PLANS = [
     ],
     "cons": [
       "Shared bathroom (5 residents sharing 4 baths)"
-    ]
-  },
-  {
-    "property": "Yugo Austin Corner",
-    "plan": "2 Bed, 1.5 Bath Loft",
-    "roomType": "2 Bed / 5.0 Bath",
-    "beds": 2,
-    "baths": 5.0,
-    "sqFt": "",
-    "minPrice": null,
-    "maxPrice": null,
-    "availability": "Sold Out",
-    "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-1-5-bath-loft-642692",
-    "imagePath": "https://yugo.com/resource/blob/642360/6d871285bc6806efc64cce28c2650582/yugo-austincorner-702-9-data.jpg",
-    "dataWarning": null,
-    "pros": [
-      "Fully furnished options available"
-    ],
-    "cons": [
-      "Currently sold out / waitlist only"
     ]
   },
   {
