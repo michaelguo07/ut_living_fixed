@@ -1,7 +1,7 @@
 import { normalizePropertyName, slugify } from './utils.js';
 
-export const LAST_UPDATED = "November 30, 2026";
-export const LAST_UPDATED_ISO = "2026-11-30T17:56:38.197770";
+export const LAST_UPDATED = "December 07, 2026";
+export const LAST_UPDATED_ISO = "2026-12-07T18:00:31.845036";
 
 const RAW_FLOOR_PLANS = [
   {
@@ -684,7 +684,7 @@ const RAW_FLOOR_PLANS = [
     "maxPrice": 1039,
     "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/the-block/floor-plans",
-    "imagePath": "https://www.americancampus.com/getmedia/6ec4e6af-e416-4a3c-bd92-7c955d192cdd/671-23rd-3-Bed-3-Bath-C-Private-ORIGINAL-01.png?width=660&height=446&ext=.png",
+    "imagePath": "https://www.americancampus.com/getmedia/890b904e-37ae-4f1c-8b96-c7647303eb04/671-23rd-3-Bed-3-Bath-C-Private-FURNISHED.png?width=660&height=445&ext=.png",
     "dataWarning": null,
     "pros": [
       "Fully furnished options available",
@@ -4802,7 +4802,7 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": 874,
     "maxPrice": 964,
-    "availability": "Available",
+    "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/64ffa1eb-5b4f-40cc-8d7b-dde0f406b5a6/672_Furnished-3-Bed-2-Bath-Rio-Grande-01-copy.png?width=660&height=445&ext=.png",
     "dataWarning": null,
@@ -4971,16 +4971,16 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": 1134,
     "maxPrice": 1134,
-    "availability": "Limited Availability",
+    "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/d2d820c6-2789-428c-999c-23b5ce9169af/673_Furnished-2-Bed-2-Bath-Siena-01-copy.png?width=660&height=446&ext=.png",
     "dataWarning": null,
     "pros": [
-      "Fully furnished options available",
-      "Direct lease available"
+      "Fully furnished options available"
     ],
     "cons": [
-      "Shared bathroom (2 residents sharing 0 baths)"
+      "Shared bathroom (2 residents sharing 0 baths)",
+      "Waitlist status (limited immediate spots)"
     ]
   },
   {
@@ -5137,16 +5137,16 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": 1194,
     "maxPrice": 1194,
-    "availability": "Limited Availability",
+    "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/a5ee665a-756d-4b69-9fc0-80aea40d77c2/672_4-Bed-4-Bath-w-Loft.png?width=2750&height=1855&ext=.png",
     "dataWarning": null,
     "pros": [
-      "Fully furnished options available",
-      "Direct lease available"
+      "Fully furnished options available"
     ],
     "cons": [
-      "Shared bathroom (4 residents sharing 0 baths)"
+      "Shared bathroom (4 residents sharing 0 baths)",
+      "Waitlist status (limited immediate spots)"
     ]
   },
   {
@@ -6564,16 +6564,16 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "1020",
     "minPrice": 1069,
     "maxPrice": 1195,
-    "availability": "Available",
+    "availability": "Sold Out",
     "url": "https://legacyonrio.com/floorplans/",
     "imagePath": "https://legacyonrio.com/wp-content/uploads/2026/03/18_legacy-on-rio-floorplans_D3.jpg",
     "dataWarning": null,
     "pros": [
-      "Fully furnished options available",
-      "Direct lease available"
+      "Fully furnished options available"
     ],
     "cons": [
-      "Shared bathroom (4 residents sharing 2 baths)"
+      "Shared bathroom (4 residents sharing 2 baths)",
+      "Currently sold out / waitlist only"
     ]
   },
   {
@@ -6605,7 +6605,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 4.0,
     "sqFt": "1301",
     "minPrice": 1069,
-    "maxPrice": 1340,
+    "maxPrice": 1370,
     "availability": "Sold Out",
     "url": "https://legacyonrio.com/floorplans/",
     "imagePath": "https://legacyonrio.com/wp-content/uploads/2026/03/22_legacy-on-rio-floorplans_D12_.jpg",
@@ -6687,7 +6687,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1196",
-    "minPrice": 1120,
+    "minPrice": 1340,
     "maxPrice": 1345,
     "availability": "Available",
     "url": "https://legacyonrio.com/floorplans/",
@@ -7303,7 +7303,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 4.0,
     "sqFt": "1257",
     "minPrice": 1334,
-    "maxPrice": 1425,
+    "maxPrice": 1470,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_D2_1318.jpg",
@@ -7342,8 +7342,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1345",
-    "minPrice": 1465,
-    "maxPrice": 1480,
+    "minPrice": 1500,
+    "maxPrice": 1515,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_D4_1538.jpg",
@@ -7527,8 +7527,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 5,
     "baths": 5.0,
     "sqFt": "1657",
-    "minPrice": 1465,
-    "maxPrice": 1480,
+    "minPrice": 1510,
+    "maxPrice": 1525,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_E6_1615.jpg",
@@ -7760,7 +7760,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 3.0,
     "sqFt": "1173",
     "minPrice": 1465,
-    "maxPrice": 1500,
+    "maxPrice": 1465,
     "availability": "Sold Out",
     "url": "https://moontoweratx.com/floorplans/",
     "imagePath": "https://moontoweratx.com/wp-content/uploads/2026/03/5fa42549231b03.67635048337.jpg",
@@ -7802,17 +7802,16 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "1228",
     "minPrice": 1635,
     "maxPrice": 1635,
-    "availability": "Sold Out",
+    "availability": "Available",
     "url": "https://moontoweratx.com/floorplans/",
     "imagePath": "https://moontoweratx.com/wp-content/uploads/2026/03/5fa4258f7c0cf4.42480250916.jpg",
     "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
-      "Fully furnished options available"
+      "Fully furnished options available",
+      "Direct lease available"
     ],
-    "cons": [
-      "Currently sold out / waitlist only"
-    ]
+    "cons": []
   },
   {
     "property": "Moontower Just off Campus",
@@ -7822,7 +7821,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 3.0,
     "sqFt": "1195",
     "minPrice": 1530,
-    "maxPrice": 1565,
+    "maxPrice": 1530,
     "availability": "Sold Out",
     "url": "https://moontoweratx.com/floorplans/",
     "imagePath": "https://moontoweratx.com/wp-content/uploads/2026/03/5fa425cf244501.76087010677.jpg",
@@ -8111,8 +8110,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 3,
     "baths": 3.0,
     "sqFt": "1122",
-    "minPrice": 1255,
-    "maxPrice": 1255,
+    "minPrice": 1274,
+    "maxPrice": 1274,
     "availability": "Sold Out",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cce87a4976.89245477815.png",
@@ -8132,15 +8131,14 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 2.0,
     "sqFt": "1461",
-    "minPrice": 990,
-    "maxPrice": 990,
+    "minPrice": 1014,
+    "maxPrice": 1014,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd1606bfc6.07469590761.png",
     "dataWarning": null,
     "pros": [
       "Fully furnished options available",
-      "Budget-friendly rent (under $1,000/mo)",
       "Direct lease available"
     ],
     "cons": [
@@ -8155,7 +8153,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 3.0,
     "sqFt": "1222",
     "minPrice": 960,
-    "maxPrice": 985,
+    "maxPrice": 1010,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd78171f52.47368702558.png",
@@ -8176,8 +8174,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1327",
-    "minPrice": 1034,
-    "maxPrice": 1034,
+    "minPrice": 1134,
+    "maxPrice": 1134,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd4096c509.29171762328.png",
@@ -8196,8 +8194,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1382",
-    "minPrice": 1034,
-    "maxPrice": 1034,
+    "minPrice": 1134,
+    "maxPrice": 1134,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd91dd88b1.65034471936.png",
@@ -8236,8 +8234,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 5,
     "baths": 5.0,
     "sqFt": "1577",
-    "minPrice": 1089,
-    "maxPrice": 1089,
+    "minPrice": 1090,
+    "maxPrice": 1090,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cdae8abc53.18293786247.png",
@@ -8540,7 +8538,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 1.0,
     "sqFt": "",
-    "minPrice": 1239,
+    "minPrice": 1249,
     "maxPrice": null,
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-1-bath-deluxe-642688",
